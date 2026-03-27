@@ -35,7 +35,7 @@ Uma cena de plataforma 2D simples demonstrando o recurso em funcionamento, com:
 - Personagem **Fei** com Skeleton Rig completo (ossos para cabeça, tronco, braços, pernas e acessórios)
 - Animações de **Idle** e **Corrida** conectadas ao movimento do jogador
 - Física com **pulo** funcional em múltiplas plataformas
-- Cenário com fundo animado do pacote Sunny Land
+- Cenário com fundo do pacote Sunny Land
 
 ### Controles:
 | Tecla | Ação |
@@ -54,7 +54,6 @@ Uma cena de plataforma 2D simples demonstrando o recurso em funcionamento, com:
 
 ### AAA / AA
 - **Rayman Origins / Legends** (Ubisoft) — referência clássica de animação 2D com esqueleto
-- **Octopath Traveler** (Square Enix) — personagens pixel art com rig para movimentação fluida
 
 ---
 
